@@ -32,16 +32,6 @@ curl http://localhost:8080/orders/100
   * Each microservice has its own database.
   * It cannot directly access another service's database.
 
-Example:
 
-User Service → users_db
-
-Order Service → orders_db
-Why Database per Service?
-Loose coupling
-
-Scalability
-
-Easier ownership
 
 
